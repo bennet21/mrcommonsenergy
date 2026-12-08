@@ -11,7 +11,7 @@ readEdgeBuildings <- function(subtype = c("FE", "Floorspace"), subset) {
   subtype <- match.arg(subtype)
 
   # input data version
-  ver <- "2.10_floorspace"
+  ver <- "2.12"
   data <- read.csv(file.path(ver, "EDGE_buildings.csv"), comment.char = "*")
   data <- as.magpie(data)
 
