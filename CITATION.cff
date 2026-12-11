@@ -3,8 +3,8 @@ message: If you use this software, please cite it using the metadata from this f
 type: software
 title: 'mrcommonsenergy: Preprocessing functions for REMIND and other energy models
   (no landuse data)'
-version: 0.7.1
-date-released: '2026-11-23'
+version: 0.8.0
+date-released: '2026-12-11'
 abstract: Preprocessing functions for REMIND and other energy models (buildings, transport,
   industry) not using landuse data.
 authors:
