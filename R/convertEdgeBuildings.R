@@ -45,7 +45,7 @@ convertEdgeBuildings <- function(x, subtype, subset) {
       type = "regional",
       name = "regionmappingEDGE.csv",
       returnPathOnly = TRUE,
-      where = "mappingfolder"
+      where = "mrcommonsenergy"
     )
     mapping <- utils::read.csv2(mappingfile)
     regionCol <- which(names(mapping) == "RegionCodeEUR_ETP")
@@ -175,7 +175,7 @@ convertEdgeBuildings <- function(x, subtype, subset) {
       type = "regional",
       name = "regionmappingEDGE.csv",
       returnPathOnly = TRUE,
-      where = "mappingfolder"
+      where = "mrcommonsenergy"
     )
     mapping <- utils::read.csv2(mappingfile)
     regionCol <- which(names(mapping) == "RegionCodeEUR_ETP")
