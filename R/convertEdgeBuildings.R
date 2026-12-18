@@ -1,12 +1,16 @@
 #' Convert EDGE Buildings data to data on ISO country level.
 #'
 #' @param subtype either FE or Floorspace
+#'   Use \code{FloorspaceISO:2.12_highres_FS} with \code{madrat::readSource}
+#'   for country floorspace. The suffix is the dataset version.
 #' @param subset A string (or vector of strings) designating the scenario(s) to be returned.
 #' @param x MAgPIE object containing EDGE values at ISO country resolution
 #' @return EDGE data as MAgPIE object aggregated to country level
 #' @author Antoine Levesque, Robin Hasse
 #'
 convertEdgeBuildings <- function(x, subtype, subset) {
+  if (startsWith(subtype, "FloorspaceISO:")) return(x)
+
   .calcLambda <- function(exceedingYearsVec, threshold, previousYears = NULL) {
     exceedingYearsBefore <- exceedingYearsVec[exceedingYearsVec <= threshold]
     exceedingYearsAfter <- exceedingYearsVec[exceedingYearsVec > threshold]
